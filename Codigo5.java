@@ -1,0 +1,31 @@
+import java.util.Scanner;
+//Se importa la herramienta escaner
+public class Codigo5 {
+	public static void main (String[] args) { //se agrega la clase main
+	    Scanner s = new Scanner(System.in); //se agrega instancia
+	    System.out.print("Introduzca un número: ");//se corrigen comillas
+	    int ni = s.nextInt();//indicamos que queremos recibir un número
+	    int c = ni;
+	    
+	    int afo = 0;
+	    int noAfo = 0;
+	    
+	    while (ni > 0) {
+		  int digito = (int)(ni % 10);
+	      if ((digito == 3) || (digito == 7) || (digito == 8) || (digito == 9)) {
+			afo++;
+	      } else {
+			noAfo++;
+		  
+		  ni /= 10;
+	    }
+	    if (afo > noAfo) {
+	      System.out.println("El " + c + " es un número afortunado.");
+	    } else {
+	      System.out.println("El " + c + " no es un número afortunado.");
+	    }
+	    break;//se agrega break para que no se ejecute infinitamente
+	  }
+	  
+	}
+}
